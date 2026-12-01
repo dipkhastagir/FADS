@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "seeds": 20
+  },
+  "rows": [
+    {
+      "outage_mean_min": 5,
+      "policy": "P0",
+      "delivered_pct": 98.62,
+      "requests_per_msg": 1.406
+    },
+    {
+      "outage_mean_min": 5,
+      "policy": "P2",
+      "delivered_pct": 99.99,
+      "requests_per_msg": 1.034
+    },
+    {
+      "outage_mean_min": 15,
+      "policy": "P0",
+      "delivered_pct": 97.41,
+      "requests_per_msg": 1.435
+    },
+    {
+      "outage_mean_min": 15,
+      "policy": "P2",
+      "delivered_pct": 99.96,
+      "requests_per_msg": 1.038
+    },
+    {
+      "outage_mean_min": 30,
+      "policy": "P0",
+      "delivered_pct": 95.97,
+      "requests_per_msg": 1.468
+    },
+    {
+      "outage_mean_min": 30,
+      "policy": "P2",
+      "delivered_pct": 99.95,
+      "requests_per_msg": 1.041
+    },
+    {
+      "outage_mean_min": 60,
+      "policy": "P0",
+      "delivered_pct": 92.32,
+      "requests_per_msg": 1.555
+    },
+    {
+      "outage_mean_min": 60,
+      "policy": "P2",
+      "delivered_pct": 99.93,
+      "requests_per_msg": 1.044
+    }
+  ]
+}

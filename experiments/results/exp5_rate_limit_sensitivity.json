@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "seeds": 20
+  },
+  "rows": [
+    {
+      "provider_limit_per_min": 30,
+      "policy": "P0",
+      "delivered_pct": 93.72,
+      "requests_per_msg": 1.983,
+      "rejections_429_per_msg": 0.49,
+      "latency_p95_min": 44.2
+    },
+    {
+      "provider_limit_per_min": 30,
+      "policy": "P2",
+      "delivered_pct": 99.96,
+      "requests_per_msg": 1.041,
+      "rejections_429_per_msg": 0.013,
+      "latency_p95_min": 61.0
+    },
+    {
+      "provider_limit_per_min": 40,
+      "policy": "P0",
+      "delivered_pct": 97.41,
+      "requests_per_msg": 1.435,
+      "rejections_429_per_msg": 0.196,
+      "latency_p95_min": 35.2
+    },
+    {
+      "provider_limit_per_min": 40,
+      "policy": "P2",
+      "delivered_pct": 99.96,
+      "requests_per_msg": 1.038,
+      "rejections_429_per_msg": 0.01,
+      "latency_p95_min": 45.7
+    },
+    {
+      "provider_limit_per_min": 50,
+      "policy": "P0",
+      "delivered_pct": 98.44,
+      "requests_per_msg": 1.101,
+      "rejections_429_per_msg": 0.022,
+      "latency_p95_min": 29.2
+    },
+    {
+      "provider_limit_per_min": 50,
+      "policy": "P2",
+      "delivered_pct": 99.96,
+      "requests_per_msg": 1.036,
+      "rejections_429_per_msg": 0.008,
+      "latency_p95_min": 37.4
+    },
+    {
+      "provider_limit_per_min": 60,
+      "policy": "P0",
+      "delivered_pct": 98.47,
+      "requests_per_msg": 1.058,
+      "rejections_429_per_msg": 0.0,
+      "latency_p95_min": 28.5
+    },
+    {
+      "provider_limit_per_min": 60,
+      "policy": "P2",
+      "delivered_pct": 99.96,
+      "requests_per_msg": 1.027,
+      "rejections_429_per_msg": 0.0,
+      "latency_p95_min": 36.8
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "seeds": 20
+  },
+  "rows": [
+    {
+      "policy": "P0",
+      "name": "Existing: next tick, 3 attempts",
+      "delivered_pct": 97.41,
+      "abandoned_per_10k": 259,
+      "requests_per_msg": 1.435,
+      "rejections_429_per_msg": 0.196,
+      "outage_request_share_pct": 4.89,
+      "latency_p50_min": 12.7,
+      "latency_p95_min": 35.2
+    },
+    {
+      "policy": "A1",
+      "name": "429 deferral only",
+      "delivered_pct": 98.47,
+      "abandoned_per_10k": 153,
+      "requests_per_msg": 1.257,
+      "rejections_429_per_msg": 0.2,
+      "outage_request_share_pct": 5.17,
+      "latency_p50_min": 13.0,
+      "latency_p95_min": 35.8
+    },
+    {
+      "policy": "A2",
+      "name": "429 deferral + pacer",
+      "delivered_pct": 98.44,
+      "abandoned_per_10k": 156,
+      "requests_per_msg": 1.068,
+      "rejections_429_per_msg": 0.01,
+      "outage_request_share_pct": 5.33,
+      "latency_p50_min": 13.8,
+      "latency_p95_min": 37.9
+    },
+    {
+      "policy": "A3",
+      "name": "429 deferral + pacer + backoff",
+      "delivered_pct": 98.71,
+      "abandoned_per_10k": 129,
+      "requests_per_msg": 1.068,
+      "rejections_429_per_msg": 0.01,
+      "outage_request_share_pct": 5.09,
+      "latency_p50_min": 13.8,
+      "latency_p95_min": 37.9
+    },
+    {
+      "policy": "P2",
+      "name": "FADS (proposed)",
+      "delivered_pct": 99.96,
+      "abandoned_per_10k": 4,
+      "requests_per_msg": 1.038,
+      "rejections_429_per_msg": 0.01,
+      "outage_request_share_pct": 0.75,
+      "latency_p50_min": 14.4,
+      "latency_p95_min": 45.7
+    }
+  ]
+}

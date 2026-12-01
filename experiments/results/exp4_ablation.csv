@@ -1,0 +1,6 @@
+policy,name,delivered_pct,abandoned_per_10k,requests_per_msg,rejections_429_per_msg,outage_request_share_pct,latency_p50_min,latency_p95_min
+P0,"Existing: next tick, 3 attempts",97.41,259,1.435,0.196,4.89,12.7,35.2
+A1,429 deferral only,98.47,153,1.257,0.2,5.17,13.0,35.8
+A2,429 deferral + pacer,98.44,156,1.068,0.01,5.33,13.8,37.9
+A3,429 deferral + pacer + backoff,98.71,129,1.068,0.01,5.09,13.8,37.9
+P2,FADS (proposed),99.96,4,1.038,0.01,0.75,14.4,45.7

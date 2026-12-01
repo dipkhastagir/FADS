@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "batches": 200000,
+    "stall_probability": 0.01
+  },
+  "rows": [
+    {
+      "lease_min": 1,
+      "duplicates_per_10k_unfenced": 10.47,
+      "duplicates_per_10k_fenced": 0.78,
+      "crash_recovery_min": 1.2,
+      "reclaims_per_10k_batches": 21.3
+    },
+    {
+      "lease_min": 2,
+      "duplicates_per_10k_unfenced": 6.08,
+      "duplicates_per_10k_fenced": 0.46,
+      "crash_recovery_min": 2.2,
+      "reclaims_per_10k_batches": 12.4
+    },
+    {
+      "lease_min": 5,
+      "duplicates_per_10k_unfenced": 2.39,
+      "duplicates_per_10k_fenced": 0.17,
+      "crash_recovery_min": 5.2,
+      "reclaims_per_10k_batches": 4.6
+    },
+    {
+      "lease_min": 10,
+      "duplicates_per_10k_unfenced": 0.87,
+      "duplicates_per_10k_fenced": 0.07,
+      "crash_recovery_min": 10.2,
+      "reclaims_per_10k_batches": 1.7
+    },
+    {
+      "lease_min": 20,
+      "duplicates_per_10k_unfenced": 0.15,
+      "duplicates_per_10k_fenced": 0.01,
+      "crash_recovery_min": 20.2,
+      "reclaims_per_10k_batches": 0.4
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+policy,name,delivered_pct,delivered_std_pct,abandoned_per_10k,requests_per_msg,rejections_429_per_msg,outage_request_share_pct,latency_p50_min,latency_p95_min
+P0,"Existing: next tick, 3 attempts",97.41,1.9,259,1.435,0.196,4.89,12.7,35.2
+P1,"Backoff + jitter, 3 attempts",97.46,1.9,254,1.427,0.193,4.7,12.7,35.2
+P1b,"Backoff + jitter, 6 attempts",99.8,0.7,20,1.468,0.198,5.22,13.2,39.3
+P2,FADS (proposed),99.96,0.02,4,1.038,0.01,0.75,14.4,45.7
